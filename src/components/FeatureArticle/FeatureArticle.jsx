@@ -9,7 +9,7 @@ import LoadingIndicator from "../LoadingIndicator/LoadingIndicator"
 
 function FeatureArticle () {
 
-  const selectedArticle = "Semana_Mundial_del_Espacio"
+  const selectedArticle = "Dia_de_Accion_de_Gracias"
   
   const { article, articleImg, isLoading, error } = useWikipediaArticle (selectedArticle)
 
