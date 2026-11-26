@@ -33,7 +33,7 @@ function Header({ isOverlay }) {
           width="50"
           height="50"
         />
-        <span>Explorador de Wikipedia</span>
+        <span>Wikipedia Explorer</span>
       </Brand>
 
       <NavigationBar $isOverlay={isOverlay} aria-label="Navegación principal">
